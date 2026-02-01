@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Order - BookStore</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="logo">📚 BookStore</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/shop">Shop</a></li>
+                <li><a href="/bestsellers">Best Sellers</a></li>
+                <li><a href="/track-order">Track Order</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="/cart" class="cart-icon">
+                    🛒
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 style="margin-bottom: 2rem;">Track Your Order</h1>
+
+        <div style="max-width: 600px; margin: 0 auto;">
+            <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: var(--shadow); margin-bottom: 2rem;">
+                <h2 style="margin-bottom: 1.5rem;">Search Order</h2>
+                <div class="form-group">
+                    <label>Order ID</label>
+                    <input type="text" id="orderIdInput" placeholder="Enter Order ID (e.g., ORD123456)">
+                </div>
+                <button class="btn btn-primary" style="width: 100%; margin-bottom: 1rem;" onclick="trackByOrderId()">
+                    Track by Order ID
+                </button>
+                
+                <div style="text-align: center; margin: 1.5rem 0; color: var(--text-light);">OR</div>
+                
+                <div class="form-group">
+                    <label>Mobile Number</label>
+                    <input type="tel" id="mobileInput" placeholder="Enter mobile number">
+                </div>
+                <button class="btn btn-secondary" style="width: 100%;" onclick="trackByMobile()">
+                    Track by Mobile
+                </button>
+            </div>
+
+            <div id="orderDetails"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About BookStore</h3>
+                <p>Your one-stop destination for all your reading needs.</p>
+                    <p style="margin-top: 0.4rem; font-weight: 600;">Owners: Lavay &amp; Lakshay Choudhary</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BookStore. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/track-order.js"></script>
+</body>
+</html>
+
+

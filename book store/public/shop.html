@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - BookStore</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="logo">📚 BookStore</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/shop">Shop</a></li>
+                <li><a href="/bestsellers">Best Sellers</a></li>
+                <li><a href="/track-order">Track Order</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Search books, authors...">
+            </div>
+            <div class="nav-actions">
+                <a href="/cart" class="cart-icon">
+                    🛒
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="auth-buttons">
+                    <a href="/login" class="btn btn-secondary">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 style="margin-bottom: 2rem;">All Books</h1>
+
+        <div style="display: grid; grid-template-columns: 250px 1fr; gap: 2rem;">
+            <!-- Sidebar Filters -->
+            <div style="background: white; padding: 1.5rem; border-radius: 15px; box-shadow: var(--shadow); height: fit-content;">
+                <h3 style="margin-bottom: 1.5rem; color: var(--primary-color);">Filters</h3>
+                
+                <!-- Categories -->
+                <div class="filter-group category-filter" style="margin-bottom: 2rem;">
+                    <p class="filter-title">Categories</p>
+                    <div class="category-chip-list">
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="" checked onchange="applyFilters()">
+                            <span>All Categories</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Self-Help" onchange="applyFilters()">
+                            <span>Self-Help</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Finance" onchange="applyFilters()">
+                            <span>Finance</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Communication" onchange="applyFilters()">
+                            <span>Communication</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Motivation" onchange="applyFilters()">
+                            <span>Motivation</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Business" onchange="applyFilters()">
+                            <span>Business</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Psychology" onchange="applyFilters()">
+                            <span>Psychology</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Novel" onchange="applyFilters()">
+                            <span>Novel</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Fiction" onchange="applyFilters()">
+                            <span>Fiction</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Romance" onchange="applyFilters()">
+                            <span>Romance</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Academic" onchange="applyFilters()">
+                            <span>Academic</span>
+                        </label>
+                        <label class="chip-option">
+                            <input type="radio" name="category" value="Biography" onchange="applyFilters()">
+                            <span>Biography</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Price Range -->
+                <div class="filter-group" style="margin-bottom: 2rem;">
+                    <div class="price-range-header">
+                        <span class="filter-title">Price Range</span>
+                        <span id="priceRangeValue" class="price-range-badge">Any price</span>
+                    </div>
+                    <div class="price-slider-row">
+                        <input
+                            type="range"
+                            id="priceRange"
+                            min="0"
+                            max="5000"
+                            step="50"
+                            value="5000"
+                            oninput="handlePriceChange(true)"
+                        >
+                        <span id="priceRangeBubble" class="price-range-bubble">Any</span>
+                    </div>
+                    <p class="price-slider-hint">Drag to set a maximum price. Slide to the end for no cap.</p>
+                </div>
+
+                <!-- Sort By -->
+                <div class="filter-group">
+                    <label style="font-weight: 600; margin-bottom: 0.75rem; display: block;">Sort By</label>
+                    <select id="sortFilter" onchange="applyFilters()" style="width: 100%; padding: 0.5rem; border: 2px solid var(--border-color); border-radius: 8px;">
+                        <option value="">Default</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest First</option>
+                        <option value="bestseller">Best Sellers</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Books Grid -->
+            <div>
+                <div class="books-grid" id="booksGrid">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About BookStore</h3>
+                <p>Your one-stop destination for all your reading needs.</p>
+                    <p style="margin-top: 0.4rem; font-weight: 600;">Owners: Lavay &amp; Lakshay Choudhary</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="/">Home</a>
+                <a href="/shop">Shop</a>
+                <a href="/bestsellers">Best Sellers</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BookStore. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/shop.js"></script>
+</body>
+</html>
+
+

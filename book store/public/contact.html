@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - BookStore</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="/" class="logo">📚 BookStore</a>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/shop">Shop</a></li>
+            <li><a href="/bestsellers">Best Sellers</a></li>
+            <li><a href="/track-order">Track Order</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact" class="active">Contact</a></li>
+        </ul>
+        <a href="/cart" class="cart-icon">🛒 <span>0</span></a>
+    </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="contact-hero">
+    <div class="container">
+        <h1>Get In Touch</h1>
+        <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+    </div>
+</section>
+
+<!-- ================= INFO CARDS ================= -->
+<section style="background: #f8f9fa; padding: 4rem 0;">
+    <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 3rem;">
+            
+            <div style="background: white; padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">📧</div>
+                <h3 style="margin-bottom: 0.5rem;">Email Us</h3>
+                <p style="color: #666; margin-bottom: 0.5rem;">For general inquiries</p>
+                <div style="display: grid; gap: 0.35rem;">
+                    <a href="mailto:lakshaychoudhary365@gmail.com" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">lakshaychoudhary365@gmail.com</a>
+                    <a href="mailto:mrsnewzebral85@gmail.com" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">mrsnewzebral85@gmail.com</a>
+                </div>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">📞</div>
+                <h3 style="margin-bottom: 0.5rem;">Call Us</h3>
+                <p style="color: #666; margin-bottom: 0.5rem;">Monday - Friday, 9 AM - 6 PM</p>
+                <a href="tel:+919876543210" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">+91 9876543210</a>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🏢</div>
+                <h3 style="margin-bottom: 0.5rem;">Visit Us</h3>
+                <p style="color: #666; margin-bottom: 0.5rem;">Our office location</p>
+                <p style="color: var(--primary-color); font-weight: 600;">New Delhi, India</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT FORM ================= -->
+<section class="contact-form-section">
+    <div class="container">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h2 style="margin-bottom: 1rem;">Send us a Message</h2>
+                <p style="color: #666; font-size: 1.1rem;">Fill out the form below and we'll get back to you shortly. We value your feedback!</p>
+            </div>
+
+            <form id="contactForm" class="contact-form" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Your Name *</label>
+                        <input type="text" name="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Your Email *</label>
+                        <input type="email" name="email" placeholder="example@gmail.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="text" name="phone" placeholder="+91 9876543210">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Subject *</label>
+                        <input type="text" name="title" placeholder="Login issue / Order issue" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Message *</label>
+                    <textarea name="message" rows="6" placeholder="Tell us your message, issue, or feedback..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+
+            </form>
+
+            <div id="contactFormMessage" style="margin-top: 1.5rem;"></div>
+
+            <div style="background: #f0f4ff; padding: 2rem; border-radius: 15px; margin-top: 3rem; border-left: 4px solid var(--primary-color);">
+                <h3 style="margin-top: 0; display: flex; align-items: center; gap: 0.5rem;">
+                    📋 FAQ & Quick Help
+                </h3>
+
+                <div style="background: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                    <div style="font-size: 2rem;">📦</div>
+                    <div style="flex: 1;">
+                        <div style="font-weight: 700; font-size: 1.05rem; margin-bottom: 0.15rem;">Track your order instantly</div>
+                        <div style="color: #555;">Click below, enter your order ID, and get live status updates.</div>
+                    </div>
+                    <a href="/track-order" style="background: var(--primary-color); color: white; padding: 0.75rem 1.2rem; border-radius: 10px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 0.35rem; box-shadow: 0 6px 18px rgba(0,0,0,0.12);">
+                        <span>Track Order</span>
+                        <span style="font-size: 1rem;">→</span>
+                    </a>
+                </div>
+
+                <style>
+                    .faq-accordion { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.75rem; }
+                    .faq-item { background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); overflow: hidden; border: 1px solid #e7ebf3; }
+                    .faq-question { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.25rem; cursor: pointer; font-weight: 700; color: #1f2933; }
+                    .faq-question:hover { background: #f7f9fc; }
+                    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.25s ease, padding 0.25s ease; padding: 0 1.25rem; color: #525f7a; }
+                    .faq-item.open .faq-answer { padding: 0 1.25rem 1rem 1.25rem; max-height: 200px; }
+                    .faq-arrow { transition: transform 0.25s ease; color: var(--primary-color); }
+                    .faq-item.open .faq-arrow { transform: rotate(90deg); }
+                </style>
+
+                <ul class="faq-accordion">
+                    <li class="faq-item">
+                        <div class="faq-question">
+                            <span>How long does it take to get a response?</span>
+                            <span class="faq-arrow">▶</span>
+                        </div>
+                        <div class="faq-answer">
+                            We typically respond within 24 hours. Weekend queries may take a little longer.
+                        </div>
+                    </li>
+
+                    <li class="faq-item">
+                        <div class="faq-question">
+                            <span>Can I track my order?</span>
+                            <span class="faq-arrow">▶</span>
+                        </div>
+                        <div class="faq-answer">
+                            Yes! Use our Track Order page and enter your order ID to see live status updates.
+                        </div>
+                    </li>
+
+                    <li class="faq-item">
+                        <div class="faq-question">
+                            <span>What if I have a return issue?</span>
+                            <span class="faq-arrow">▶</span>
+                        </div>
+                        <div class="faq-answer">
+                            Submit the form and mention "Return" in the subject. Our team will guide you through the process.
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>About BookStore</h3>
+            <p>Your one-stop destination for all your reading needs. We offer a wide range of books across various genres.</p>
+            <p style="margin-top: 0.4rem; font-weight: 600;">Owners: Lavay &amp; Lakshay Choudhary</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="/">Home</a>
+            <a href="/shop">Shop</a>
+            <a href="/bestsellers">Best Sellers</a>
+            <a href="/about">About Us</a>
+            <a href="/contact">Contact</a>
+        </div>
+        <div class="footer-section">
+            <h3>Policies</h3>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Shipping Policy</a>
+            <a href="#">Return Policy</a>
+        </div>
+        <div class="footer-section">
+            <h3>Connect With Us</h3>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2024 BookStore. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- ================= EMAILJS ================= -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+    // FAQ accordion toggle
+    document.querySelectorAll('.faq-item').forEach((item) => {
+        item.querySelector('.faq-question').addEventListener('click', () => {
+            item.classList.toggle('open');
+        });
+    });
+</script>
+
+<script>
+    /* ====== EmailJS Init ====== */
+    emailjs.init({
+        publicKey: "fUvqiMKzuFxk8kYpR"
+    });
+
+    /* ====== Form Submit ====== */
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const msgBox = document.getElementById("contactFormMessage");
+        const btn = this.querySelector("button");
+
+        btn.disabled = true;
+        btn.innerHTML = "Sending...";
+
+        console.log("Form data:", {
+            service_id: "service_0le2bka",
+            template_id: "faijntx",
+            form_data: {
+                from_name: this.elements.name.value,
+                from_email: this.elements.email.value,
+                subject: this.elements.title.value,
+                message: this.elements.message.value
+            }
+        });
+
+        emailjs.sendForm(
+            "service_0le2bka",
+            "template_9sckw2e",
+            this
+        ).then((response) => {
+            console.log("SUCCESS:", response);
+            msgBox.innerHTML = "<p style='color:green;font-size:16px;padding:10px;'>✔ Message sent successfully! We'll reply soon.</p>";
+            this.reset();
+            btn.disabled = false;
+            btn.innerHTML = "Send Message";
+        }).catch((error) => {
+            console.error("ERROR:", error);
+            msgBox.innerHTML = "<p style='color:red;font-size:16px;padding:10px;'>❌ Error: " + error.text + "</p>";
+            btn.disabled = false;
+            btn.innerHTML = "Send Message";
+        });
+    });
+</script>
+
+</body>
+</html>
